@@ -1,18 +1,8 @@
-# NoctTwin: a personalised digital twin for nocturnal hypoglycemia in type 2 diabetes
+# NoctTwin
 
-## Title and team
-- **Project:** NoctTwin: a personalised digital twin for nocturnal hypoglycemia in type 2 diabetes
-- **Team:** AlooDUM
-- **College:** Arka Jain University, Jamshedpur
-- **Members:** Nivesh Kumar · Kriti Kumari · Bhoomi Singh · Abhinav Tiwary
-- **Team Leader:** Abhinav Tiwary
-- **Competition:** Happiest Health Digital Twin Challenge 2026
+A personalised digital twin for nocturnal hypoglycemia prediction and overnight glucose trajectory forecasting in Type 2 Diabetes.
 
----
-
-## Project Title and Problem Statement
-**NoctTwin: A Personalised Digital Twin for Nocturnal Hypoglycemia in Type 2 Diabetes**
-
+## Problem Statement
 Nocturnal hypoglycemia is an acute, dangerous complication in the management of Type 2 Diabetes Mellitus (T2DM). As patients sleep, counter-regulatory symptom perception is blunted, leaving severe drops in blood glucose undetected. Clinicians face two difficult bedside decisions each evening:
 1. **Risk Stratification at Bedtime (22:00):** Accurately predicting which patient will suffer a persistent, clinically significant nocturnal glucose low (<70 mg/dL between 23:00 and 06:00) using continuous glucose monitoring (CGM) sensor history.
 2. **Personalised Trajectory & Countermeasure Evaluation:** Forecasting the expected nocturnal trajectory and simulating what-if preventative adjustments—such as bedside carbohydrate snacks (15g or 30g) or secretagogue dose down-titration—prior to sleep.
@@ -124,20 +114,8 @@ Event concentration: the top 10% of patients account for 48.0% of all strict noc
 
 ---
 
-## Demo Video
-Unlisted YouTube video: https://youtu.be/55ZW_UGlgbQ
-Updated video walkthrough: https://youtu.be/043O1jUg5GI
-
----
-
-## Architecture Diagram
+## Architecture
 The system architecture and end-to-end data pipeline is documented in [docs/architecture.pdf](docs/architecture.pdf).
-
----
-
-## Presentation
-- Presentation Deck (PDF): [docs/AlooDUM_slides.pdf](docs/AlooDUM_slides.pdf)
-- Presentation Deck (PowerPoint): [docs/AlooDUM_slides.pptx](docs/AlooDUM_slides.pptx)
 
 ---
 
@@ -157,8 +135,6 @@ The system architecture and end-to-end data pipeline is documented in [docs/arch
 │   ├── processed/
 │   └── raw/
 ├── docs/
-│   ├── AlooDUM_slides.pdf
-│   ├── AlooDUM_slides.pptx
 │   └── architecture.pdf
 ├── reports/
 │   └── figures/
@@ -240,11 +216,11 @@ python scripts/export_ui_data.py
 
 ---
 
-## Open-Source License Details
-- Software License: MIT License (see [LICENSE](LICENSE)). Copyright (c) 2026 Team AlooDUM.
-- Dataset License: Creative Commons Attribution 4.0 International (CC BY 4.0), Zhao et al., *Scientific Data*, 2023.
+## License
+- **Software:** MIT License (see [LICENSE](LICENSE)).
+- **Dataset:** Creative Commons Attribution 4.0 International (CC BY 4.0), Zhao et al., *Scientific Data*, 2023.
 
 ---
 
-### Regulatory Disclaimer
-*NoctTwin is an academic decision support prototype, not an FDA- or CE-marked medical device. It does not provide automated diagnostic or therapeutic decisions.*
+### Disclaimer
+*NoctTwin is a research and decision support prototype, not an FDA- or CE-marked medical device. It does not provide automated diagnostic or therapeutic decisions.*
